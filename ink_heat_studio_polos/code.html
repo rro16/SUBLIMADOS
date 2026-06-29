@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ink &amp; Heat Studio - Polos Sublimados</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#fefcff",
+                    "primary-fixed": "#d8e2ff",
+                    "surface-tint": "#005bc0",
+                    "inverse-primary": "#adc7ff",
+                    "tertiary-fixed": "#ffdbcc",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb695",
+                    "on-background": "#181c23",
+                    "outline": "#717786",
+                    "surface-container-high": "#e6e8f3",
+                    "surface": "#f9f9ff",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed-dim": "#adc7ff",
+                    "background": "#f9f9ff",
+                    "surface-container-highest": "#e0e2ed",
+                    "surface-bright": "#f9f9ff",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#001a41",
+                    "primary": "#0059bb",
+                    "tertiary-container": "#c64f00",
+                    "surface-variant": "#e0e2ed",
+                    "inverse-surface": "#2d3039",
+                    "on-surface-variant": "#414754",
+                    "on-secondary-container": "#4b637e",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#0070ea",
+                    "secondary-container": "#c7dfff",
+                    "on-tertiary-fixed-variant": "#7c2e00",
+                    "on-tertiary-fixed": "#351000",
+                    "on-secondary-fixed": "#011d35",
+                    "error-container": "#ffdad6",
+                    "inverse-on-surface": "#eef0fb",
+                    "error": "#ba1a1a",
+                    "tertiary": "#9e3d00",
+                    "surface-container-low": "#f1f3fe",
+                    "outline-variant": "#c1c6d7",
+                    "surface-container": "#ebedf9",
+                    "secondary-fixed-dim": "#b0c9e8",
+                    "on-tertiary-container": "#fffbff",
+                    "on-secondary-fixed-variant": "#314863",
+                    "secondary-fixed": "#d1e4ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed-variant": "#004493",
+                    "surface-dim": "#d7d9e5",
+                    "secondary": "#49607c",
+                    "on-surface": "#181c23",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "sm": "12px",
+                    "xl": "80px",
+                    "md": "24px",
+                    "lg": "48px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "display-xl-mobile": ["Plus Jakarta Sans"],
+                    "label-bold": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "display-xl": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "display-xl-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+                    "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "700"}],
+                    "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ink-blob {
+            mask-image: radial-gradient(circle, black 50%, transparent 100%);
+            -webkit-mask-image: radial-gradient(circle, black 50%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky z-50 shadow-sm bg-surface dark:bg-inverse-surface">
+<nav class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">
+                Ink &amp; Heat Studio
+            </div>
+<div class="hidden md:flex items-center gap-lg">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Mugs</a>
+<a class="text-primary dark:text-inverse-primary border-b-2 border-primary dark:border-inverse-primary pb-1 font-bold font-body-md text-body-md" href="#">Polos</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Bottles</a>
+</div>
+<button class="bg-primary text-on-primary px-gutter py-sm rounded-lg font-label-bold text-label-bold transition-all duration-200 ease-in-out active:scale-95 hover:bg-primary-container">
+                Get Quote
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-lg pb-xl px-gutter max-w-container-max mx-auto flex flex-col md:flex-row items-center gap-lg">
+<div class="flex-1 space-y-md z-10">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-sm py-1 rounded-full font-label-bold text-label-bold">PREMIUM APPAREL</span>
+<h1 class="font-display-xl text-display-xl-mobile md:text-display-xl text-primary leading-tight">
+                    Polos Sublimados
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                    Calidad que se siente, diseño que destaca. Creamos prendas que proyectan tu identidad con la más alta tecnología en impresión textil.
+                </p>
+<div class="flex flex-wrap gap-md pt-base">
+<button class="bg-primary text-on-primary flex items-center gap-xs px-gutter py-md rounded-xl font-label-bold text-label-bold shadow-sm hover:shadow-lg transition-all active:scale-95">
+<span class="material-symbols-outlined">chat</span>
+                        WhatsApp para pedidos rápidos
+                    </button>
+<button class="border-2 border-primary text-primary px-gutter py-md rounded-xl font-label-bold text-label-bold hover:bg-primary-container/10 transition-all active:scale-95">
+                        Formulario para empresas
+                    </button>
+</div>
+</div>
+<div class="flex-1 w-full relative">
+<div class="rounded-2xl overflow-hidden shadow-xl aspect-[4/3] md:aspect-square group">
+<img alt="Ink &amp; Heat Studio high-quality sublimated polo shirts" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuZLcorZptl1uAljiYFCMErtEn--hVPiAvi-KQVXevaQl-e3go8iLv6fp2qHtr0i0ILKNz9BHoM_KCeeSxO-LtHZ9tndwAe8pG6jgLaxGB7yKC0QH7bOV3HxfkoUiClw5pDOpHD0wg7yC6M0a8Ffnx-LUW_Jop7UqYmeWQPtOREtSj2B4CaimT3mahMh5mRNYQApo8trFp3-OWJavX7UxWh4VA3szJx6WZWQhvI8XMY4DVrNbGt3f22le4Tz8K3O2pbq8WQEc7FSc"/>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-base -right-base w-24 h-24 bg-tertiary rounded-full -z-10 opacity-20 blur-2xl"></div>
+</div>
+</section>
+<!-- Quality Details Section -->
+<section class="bg-surface-container-low py-xl px-gutter">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+<div class="bg-surface p-lg rounded-xl shadow-sm border border-outline-variant/30 flex flex-col gap-sm">
+<div class="w-12 h-12 bg-primary-container/20 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">air</span>
+</div>
+<h3 class="font-headline-md text-headline-md">Breathable Fabric</h3>
+<p class="text-on-surface-variant">Tecnología Dry-Fit que permite una ventilación óptima durante todo el día.</p>
+</div>
+<div class="bg-surface p-lg rounded-xl shadow-sm border border-outline-variant/30 flex flex-col gap-sm">
+<div class="w-12 h-12 bg-secondary-container/20 rounded-lg flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">palette</span>
+</div>
+<h3 class="font-headline-md text-headline-md">Durable Prints</h3>
+<p class="text-on-surface-variant">Sublimación de alta temperatura que garantiza colores vivos que no se caen ni se agrietan.</p>
+</div>
+<div class="bg-surface p-lg rounded-xl shadow-sm border border-outline-variant/30 flex flex-col gap-sm">
+<div class="w-12 h-12 bg-tertiary-fixed-dim/20 rounded-lg flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">wash</span>
+</div>
+<h3 class="font-headline-md text-headline-md">Fácil Lavado</h3>
+<p class="text-on-surface-variant">Resistentes a múltiples ciclos de lavado sin perder su forma original.</p>
+</div>
+<div class="bg-surface p-lg rounded-xl shadow-sm border border-outline-variant/30 flex flex-col gap-sm">
+<div class="w-12 h-12 bg-on-primary-container/10 rounded-lg flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">design_services</span>
+</div>
+<h3 class="font-headline-md text-headline-md">Diseño Único</h3>
+<p class="text-on-surface-variant">Personalización total desde el cuello hasta el borde inferior de la prenda.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Catalog Section (Bento Style) -->
+<section class="py-xl px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-lg gap-md">
+<div class="space-y-base">
+<h2 class="font-headline-lg text-headline-lg">Catálogo Especializado</h2>
+<p class="text-on-surface-variant">Encuentra el estilo perfecto para cada necesidad de tu marca.</p>
+</div>
+<button class="text-primary font-label-bold flex items-center gap-xs hover:underline">
+                    Ver todo el catálogo <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 grid-rows-2 gap-md h-auto md:h-[800px]">
+<!-- Corporate Polos -->
+<div class="md:col-span-7 md:row-span-2 group relative rounded-2xl overflow-hidden shadow-lg border border-outline-variant/20">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A collection of professional corporate polo shirts featuring subtle company logos embroidered on high-quality white and navy blue pique fabric. The setting is a clean, bright minimalist studio with soft daylight, highlighting the premium texture and clean stitching of the uniforms. Professional, trustworthy, and sophisticated corporate aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAsuYOlgQM1Kxah_x59UaIKMI6N2EjmivNdcTyYh4uomNbjvgj_bKVx2iD6ZI3DvUVxKHd8UAP0cUxBWISCD5v14lVuCztE1YuVi5Kaqb22-CJLDrWpMm4qG1VNqHQ_64f1pkK9YaJwO2QyRLpDMtP-QUGHT02o1VDfiu_ad2Lt3lZm6L5l8oKzkCs0NNb7JcmAQUYzI7am4bSWrRLLmjX796aA7Cmt2HkgXB8gpzlzZp0KZDUa7wu7ttI-rH8yrBUm7ai7TMGi9Qk')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg text-white">
+<span class="bg-primary px-sm py-1 rounded text-xs font-label-bold uppercase tracking-widest mb-base inline-block">Best Seller</span>
+<h3 class="font-display-xl-mobile md:text-headline-lg text-white">Corporate Polos</h3>
+<p class="text-white/80 mt-base max-w-md">Uniformes impecables para tu equipo. Elegancia y comodidad que refuerzan tu identidad corporativa.</p>
+<button class="mt-md bg-white text-primary px-gutter py-sm rounded-lg font-label-bold hover:bg-primary-container hover:text-white transition-colors">Solicitar Cotización</button>
+</div>
+</div>
+<!-- Sport Polos -->
+<div class="md:col-span-5 md:row-span-1 group relative rounded-2xl overflow-hidden shadow-lg border border-outline-variant/20">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Vibrant athletic sport polo shirts with dynamic graphic patterns and breathable mesh side panels. The colors are high-energy neon oranges and deep charcoal greys. Captured in an action-oriented style with dramatic lighting and high contrast, emphasizing the lightweight performance fabric and ergonomic design. Energetic and modern sportswear photography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBs_Tian05cfWNxChADEv2KMyxP-Idb1J__ODeUbOhCdnjZL0aL4ze_deZUmZ99Msfw3FRLiH86IuFeLqx8f-28jaQzuh5heWQdflyLNUfox6QyEVoWUiy20ASXJKzYREzXQtxKerm46zTHQKCthVqDUBu62Dte-FQbs_0kHnP1QfkWR6Nu6f64HgZOvzvrdh8xiV8VNQwEV9ai9hGfjiG4K9xyVMALwaDGMt5cwzWd8W4Yzw2g1Q_A8MkzVm0BvLc3zXfnCTqsVrY')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg text-white">
+<h3 class="font-headline-md text-white">Sport Polos</h3>
+<p class="text-white/80 mt-xs">Rendimiento máximo para equipos deportivos y eventos activos.</p>
+</div>
+</div>
+<!-- Event Polos -->
+<div class="md:col-span-5 md:row-span-1 group relative rounded-2xl overflow-hidden shadow-lg border border-outline-variant/20">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Customized event polo shirts with large, colorful back graphics celebrating a summer festival. The fabric is a light grey jersey, and the prints feature tropical palm tree silhouettes and artistic typography. The setting is an outdoor golden hour scene with warm, hazy lighting, creating a fun, celebratory, and casual atmosphere for merchandise." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuALv7l2bv3mJyNYUe8q6t-heeCMhYSz4MfNxbBxmbrwfCebzGvpdAjlt7d5ZtFKK_DlV5sxqt-z1xS_j41myygazeGPIoN89i9Jv2Nne4QXeeyp0LJM-IJ8xXI_M2UJUXWQr-uo6XAImg9U4MQj8gozY0XCi62FLhIlNNIfc77Jqnb7ziXRQOTmXlp2y-ablCfbYW1TFlmyD9g3Dij4PnCVHAqqasa0a4B1XDB7KyZ1JIVlBwG16dhLiMuJoYTvTomEeiIUsaAtMk8')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg text-white">
+<h3 class="font-headline-md text-white">Event Polos</h3>
+<p class="text-white/80 mt-xs">Diseños llamativos para lanzamientos, festivales y activaciones.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Double CTA Section -->
+<section class="py-xl px-gutter">
+<div class="max-w-container-max mx-auto bg-inverse-surface rounded-[2rem] p-lg md:p-xl flex flex-col md:flex-row items-center gap-xl relative overflow-hidden">
+<!-- Abstract pattern background -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary opacity-10 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>
+<div class="flex-1 space-y-md text-center md:text-left z-10">
+<h2 class="font-headline-lg text-headline-lg text-inverse-on-surface">¿Listo para destacar tu marca?</h2>
+<p class="font-body-lg text-body-lg text-surface-variant max-w-xl">Ya sea un pedido personal rápido o una flota completa para tu empresa, tenemos el proceso ideal para ti.</p>
+</div>
+<div class="flex flex-col gap-md w-full md:w-auto z-10">
+<a class="bg-surface-bright text-primary flex items-center justify-between gap-lg p-md rounded-2xl hover:bg-secondary-container transition-all group active:scale-95 shadow-sm" href="#">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 bg-primary-container/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">chat</span>
+</div>
+<div class="text-left">
+<p class="font-label-bold text-label-bold text-on-surface">Atención Directa</p>
+<p class="text-xs text-on-surface-variant">WhatsApp para pedidos rápidos</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+<a class="bg-primary text-on-primary flex items-center justify-between gap-lg p-md rounded-2xl hover:bg-primary-container transition-all group active:scale-95 shadow-sm" href="#">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 bg-on-primary/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">business</span>
+</div>
+<div class="text-left">
+<p class="font-label-bold text-label-bold">Ventas Corporativas</p>
+<p class="text-xs text-on-primary/80">Formulario para empresas</p>
+</div>
+</div>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-xl bg-surface-container-low dark:bg-inverse-surface">
+<div class="flex flex-col md:flex-row justify-between items-center py-lg px-gutter max-w-container-max mx-auto gap-md">
+<div class="space-y-sm">
+<div class="font-headline-md text-headline-md font-bold text-on-surface dark:text-inverse-on-surface">
+                    Ink &amp; Heat Studio
+                </div>
+<p class="text-on-surface-variant font-body-md text-body-md">
+                    © 2024 Ink &amp; Heat Studio. All rights reserved.
+                </p>
+</div>
+<div class="flex flex-wrap justify-center gap-gutter">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md" href="#">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md" href="#">Contact Us</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors font-body-md text-body-md" href="#">Shipping Info</a>
+</div>
+<div class="flex gap-md">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-primary-container hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-primary-container hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll reveal effect
+        document.addEventListener('DOMContentLoaded', function() {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section > div').forEach(el => {
+                el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+                observer.observe(el);
+            });
+        });
+    </script>
+</body></html>

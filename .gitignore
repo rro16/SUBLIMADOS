@@ -1,0 +1,21 @@
+# Dependencias de Node (si usaras algún framework)
+node_modules/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos del editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales
+*.tmp
+*.bak
+*.bakF*
+
+# Archivos de Antigravity (no deben subirse al repo)
+.gemini/

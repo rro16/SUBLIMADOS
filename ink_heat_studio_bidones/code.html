@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bidones y Tomatodos | Ink &amp; Heat Studio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#fefcff",
+                        "primary-fixed": "#d8e2ff",
+                        "surface-tint": "#005bc0",
+                        "inverse-primary": "#adc7ff",
+                        "tertiary-fixed": "#ffdbcc",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "on-background": "#181c23",
+                        "outline": "#717786",
+                        "surface-container-high": "#e6e8f3",
+                        "surface": "#f9f9ff",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#adc7ff",
+                        "background": "#f9f9ff",
+                        "surface-container-highest": "#e0e2ed",
+                        "surface-bright": "#f9f9ff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#001a41",
+                        "primary": "#0059bb",
+                        "tertiary-container": "#c64f00",
+                        "surface-variant": "#e0e2ed",
+                        "inverse-surface": "#2d3039",
+                        "on-surface-variant": "#414754",
+                        "on-secondary-container": "#4b637e",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#0070ea",
+                        "secondary-container": "#c7dfff",
+                        "on-tertiary-fixed-variant": "#7c2e00",
+                        "on-tertiary-fixed": "#351000",
+                        "on-secondary-fixed": "#011d35",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#eef0fb",
+                        "error": "#ba1a1a",
+                        "tertiary": "#9e3d00",
+                        "surface-container-low": "#f1f3fe",
+                        "outline-variant": "#c1c6d7",
+                        "surface-container": "#ebedf9",
+                        "secondary-fixed-dim": "#b0c9e8",
+                        "on-tertiary-container": "#fffbff",
+                        "on-secondary-fixed-variant": "#314863",
+                        "secondary-fixed": "#d1e4ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#004493",
+                        "surface-dim": "#d7d9e5",
+                        "secondary": "#49607c",
+                        "on-surface": "#181c23",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "sm": "12px",
+                        "xl": "80px",
+                        "md": "24px",
+                        "lg": "48px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "display-xl-mobile": ["Plus Jakarta Sans"],
+                        "label-bold": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "display-xl": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "display-xl-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+                        "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "700"}],
+                        "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ink-shadow {
+            box-shadow: 0 10px 30px -5px rgba(16, 42, 67, 0.08);
+        }
+        .ink-shadow-hover:hover {
+            box-shadow: 0 20px 40px -10px rgba(16, 42, 67, 0.12);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- Top Navigation Bar -->
+<header class="w-full top-0 sticky z-50 shadow-sm bg-surface">
+<nav class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary">Ink &amp; Heat Studio</div>
+<div class="hidden md:flex items-center space-x-lg">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Mugs</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Polos</a>
+<a class="text-primary border-b-2 border-primary pb-1 font-bold font-body-md text-body-md" href="#">Bottles</a>
+</div>
+<button class="bg-primary text-on-primary px-lg py-sm rounded-lg font-label-bold transition-all duration-200 ease-in-out active:scale-95 hover:bg-primary-container">
+                Get Quote
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-lg pb-xl px-gutter">
+<div class="max-w-container-max mx-auto grid lg:grid-cols-2 gap-lg items-center">
+<div class="z-10 order-2 lg:order-1">
+<span class="inline-block px-sm py-xs bg-secondary-container text-on-secondary-container rounded-full font-label-bold text-[12px] uppercase mb-md">
+                        Personalización Premium
+                    </span>
+<h1 class="font-display-xl text-display-xl mb-md">Bidones y Tomatodos</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg max-w-lg">
+                        Hidratación con estilo propio. Desde el gimnasio hasta la oficina, convertimos recipientes cotidianos en declaraciones de marca únicas.
+                    </p>
+<div class="flex flex-wrap gap-md">
+<a class="bg-tertiary-container text-on-tertiary-container px-lg py-md rounded-xl font-label-bold flex items-center gap-sm ink-shadow hover:scale-105 transition-transform" href="#quote">
+<span class="material-symbols-outlined">assignment_turned_in</span>
+                            Cotizar por Mayor
+                        </a>
+<a class="border-2 border-secondary text-secondary px-lg py-md rounded-xl font-label-bold flex items-center gap-sm hover:bg-secondary/5 transition-colors" href="#">
+<span class="material-symbols-outlined">chat</span>
+                            WhatsApp Directo
+                        </a>
+</div>
+</div>
+<div class="relative order-1 lg:order-2">
+<div class="rounded-2xl overflow-hidden ink-shadow aspect-[4/3]">
+<img alt="Three stylish customized water bottles of different designs standing in a bright minimalist room. The set includes a white aluminum bottle with abstract blue and green geometric patterns, a brushed stainless steel tumbler with a mountain landscape engraving, and a sleek matte black sports bottle with a neon green circuit board design. The lighting is soft and natural, casting elegant shadows on the clean surface beneath the bottles, emphasizing a professional studio photography style." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPwgLY9ncr3Ow_HS5dCG1-iFcdclnvug1xGF8P3nYQrtIkfhkXdg-nkWgwWJ364qJH74rKKEVm-ZnTN0aP0rz25WMsTProNQC5qc9K0CzwiiUsM7JSBFy-ShDGh79ouAH4r-CNOCtFOR74D2t93U39kk1Dv7alLkNOvn4_1OGaQHP15fUUOnzgq740ZmLt-93d9z38POj_uT2yYhSHycPamjHa-anyoUV2PJ30Zfg0mUP0YysA8B4zdgfjf_rUIZHH8F09Q21DfIo"/>
+</div>
+<!-- Decorative Element -->
+<div class="absolute -z-10 -bottom-8 -right-8 w-64 h-64 bg-primary-fixed rounded-full blur-3xl opacity-30"></div>
+</div>
+</div>
+</section>
+<!-- Product Categories: Bento Style -->
+<section class="py-xl px-gutter bg-surface-container-low">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg mb-base">Nuestra Selección</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Materiales de alta durabilidad para cada necesidad.</p>
+</div>
+<div class="grid md:grid-cols-12 gap-gutter">
+<!-- Aluminum Bottle -->
+<div class="md:col-span-4 bg-surface rounded-xl p-md ink-shadow ink-shadow-hover transition-all group">
+<div class="aspect-square rounded-lg mb-md overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A professional product shot of a minimalist white aluminum water bottle on a clean grey background. The bottle features a vibrant, high-definition sublimation print of colorful artistic brushstrokes. Studio lighting creates soft highlights on the metallic surface, conveying a sense of lightweight portability and creative modern design. The overall aesthetic is clean and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkNt5CCl_E-quvhB8ugL1nUTw04_aPU_Z_yKVn1Hi8hDwmYdvt2GYUiObqsbcjuFAOcCxLjPEV4uOGkDTtQzA-zuwY8zmGmhgXQzdlbjzmmTU1t88N2whMYkP2AXcLOw2hVQHXKlkTVT2SlbcMAoGz-_8tCu9Gtbns7kfTaKXhLqAgMrRnd0r04HAcjKmcfCFE7_Gf9DOb2sdqIpZcYjqSnVJzu1YerK_kwIItWbztEGa6Ea-RQaLTxMuE5VbTcSIfvV6b3_fAV88"/>
+</div>
+<h3 class="font-headline-md text-headline-md mb-xs">Aluminio Clásico</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Ligero y versátil, ideal para eventos masivos y merchandising corporativo.</p>
+<ul class="space-y-xs text-on-surface-variant mb-md">
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary text-[20px]">check_circle</span> 600ml / 750ml</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary text-[20px]">check_circle</span> Sublimación full color</li>
+</ul>
+</div>
+<!-- Stainless Steel -->
+<div class="md:col-span-8 bg-surface rounded-xl p-md ink-shadow ink-shadow-hover transition-all group flex flex-col md:flex-row gap-lg">
+<div class="md:w-1/2 aspect-[4/3] rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A premium stainless steel double-walled thermos bottle displayed in a professional studio setting. The bottle has a sleek brushed metal finish with a sophisticated laser-engraved corporate logo. The scene is set with soft ambient lighting that emphasizes the bottle's high-quality texture and thermal insulation properties. A sense of durability and professional excellence is achieved through the cool-toned color palette and sharp details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtfTV273jyDyKPakZtrJmM_JJDEIFxo-lmzCxXAeRRZyJx_M7bl7PhzxSW3GAGkewVVeprkQR7ylc9oN_yAc-bmG_8fxBN-V9dxXbVUUpNep7NWuMpW2snwj9P8rg8ZPfAhxzSHfzvM6SyAk_i1drCpUNR4273_ExvnFuQ6_Aj1TdF3tdVDk1G5ojHlzQEhj_V7Ge6dKYs_UYbKvo3xTlvHptP3LzdQKWr7aAdcnZkFNeQemJz8RIG9YI0fjcAai5O1iyRaNqd1b4"/>
+</div>
+<div class="md:w-1/2 flex flex-col justify-center">
+<h3 class="font-headline-md text-headline-md mb-xs">Acero Inoxidable Premium</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Doble pared con aislamiento térmico. Mantiene bebidas frías por 24h y calientes por 12h.</p>
+<div class="grid grid-cols-2 gap-sm mb-lg">
+<div class="p-base bg-surface-container rounded-lg text-center">
+<span class="material-symbols-outlined text-primary">ac_unit</span>
+<p class="text-[12px] font-label-bold mt-xs uppercase">Frío 24h</p>
+</div>
+<div class="p-base bg-surface-container rounded-lg text-center">
+<span class="material-symbols-outlined text-tertiary">thermostat</span>
+<p class="text-[12px] font-label-bold mt-xs uppercase">Calor 12h</p>
+</div>
+</div>
+<button class="text-primary font-label-bold flex items-center gap-xs group-hover:gap-md transition-all">
+                                Explorar Modelos <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Sports/Polymer -->
+<div class="md:col-span-7 bg-surface rounded-xl p-md ink-shadow ink-shadow-hover transition-all group flex flex-col md:flex-row-reverse gap-lg">
+<div class="md:w-1/2 aspect-[4/3] rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A set of colorful, translucent BPA-free sports water bottles featuring ergonomic grips and flip-top lids. The bottles are displayed against a dynamic, energetic background with subtle motion blur effects. High-key lighting highlights the vibrant neon colors and the crisp printed logos. The composition is angled to suggest movement and athletic performance, aligning with a high-energy fitness lifestyle brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsPoH8moj3ViOdf0gQmH2Jj9fWdVwhEK0SLIg6hwm7VjsQFQ1XVFnZ13ngr5LdIKdO5qgbWE8t5clBIgKra3CcKgBVgN5Qvwl2UmT4rMSyuKP-EWr7ry62NtLSX3GswzSE301YHBgtwKGj9O9hdSQ_v2KntXBKnIJgaJIjHYuco0URHx-odAfgehZsrlJH1HFwP6zylqMoF0eVB0_Gv9EUZYaiOI7UW91UoHk1P1_TvL0jJEZ419KVOHWyVEiJ22UL_mjB1f5dBjQ"/>
+</div>
+<div class="md:w-1/2 flex flex-col justify-center">
+<h3 class="font-headline-md text-headline-md mb-xs">Línea Deportiva</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Materiales resistentes a impactos, libres de BPA. Con boquillas ergonómicas para alto rendimiento.</p>
+<ul class="grid grid-cols-2 gap-xs text-on-surface-variant">
+<li class="flex items-center gap-xs font-label-bold text-[13px]"><span class="material-symbols-outlined text-primary">health_and_safety</span> Libre de BPA</li>
+<li class="flex items-center gap-xs font-label-bold text-[13px]"><span class="material-symbols-outlined text-primary">fitness_center</span> Grip Ergo</li>
+<li class="flex items-center gap-xs font-label-bold text-[13px]"><span class="material-symbols-outlined text-primary">water_drop</span> Anti-derrame</li>
+<li class="flex items-center gap-xs font-label-bold text-[13px]"><span class="material-symbols-outlined text-primary">eco</span> Reciclable</li>
+</ul>
+</div>
+</div>
+<!-- Eco Gift -->
+<div class="md:col-span-5 bg-tertiary-container text-on-tertiary-container rounded-xl p-lg flex flex-col justify-between relative overflow-hidden">
+<div class="z-10">
+<h3 class="font-headline-md text-headline-md mb-md">Regalo Ecológico</h3>
+<p class="font-body-md text-body-md mb-lg">Sustituya los plásticos de un solo uso con un regalo corporativo que dura años.</p>
+<a class="inline-flex bg-on-tertiary-container text-tertiary-container px-lg py-sm rounded-lg font-label-bold" href="#">Ver Pack Eco</a>
+</div>
+<div class="absolute -bottom-10 -right-10 opacity-20">
+<span class="material-symbols-outlined text-[160px]" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Use Cases Section -->
+<section class="py-xl px-gutter">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-xl gap-md">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg mb-base">Diseñados para tu Ritmo</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Soluciones personalizadas que se adaptan a cada entorno, reforzando la identidad visual de tu proyecto o empresa.</p>
+</div>
+<div class="flex gap-sm">
+<button class="p-sm rounded-full border border-outline hover:bg-surface-container transition-colors"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="p-sm rounded-full border border-outline hover:bg-surface-container transition-colors"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-md">
+<div class="space-y-md">
+<div class="h-64 rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A modern office environment with a customized water bottle sitting on a sleek wooden desk next to a laptop. The bottle features a minimalist company logo, blending perfectly with the professional corporate atmosphere. Natural light streams in from a window, creating a warm and productive mood. This visual highlights the bottle as an essential tool for workplace hydration and brand presence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKPqi71STQpZeFr-hiEAq94x_IF8GXxJ3-LUiT7nzGC4sl-IPrT_bmn6Q_blSrt7Ua3txuwa6rDML7z7ODI7nd-FSVyv3YotnbMNAH1Ik4p4ZqVbWZ-Yn2BTSddYK0wZ6xDgAPZUkVbfTn1Hvdcu_T8Q4AQf3HD9zctY9I417_KhP6EhUI5qDkhVLOlY6Cb65blMmkQPQpAKshY825jK0DwTG25sVVJpedzBYEyJzWLw0B6u34FcnL-Jc4xMWhwmxUrO8iwtqLcEk"/>
+</div>
+<h4 class="font-label-bold text-[18px]">Merchandising de Oficina</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Fortalece la cultura interna y reduce residuos en el lugar de trabajo.</p>
+</div>
+<div class="space-y-md">
+<div class="h-64 rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of a rugged sports water bottle placed on a gym floor next to a pair of athletic shoes and a towel. The bottle shows sweat droplets on its surface, emphasizing its cooling properties. The lighting is dramatic and high-contrast, focusing on the vibrant neon colors and durable construction of the bottle. This image captures the intensity and commitment of a fitness-oriented lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDufplfAI1KI3din_jnz6GLtWTu8P4P4rRGnL57fiVd2WjbnFy5S0dADwL-00qWW9qlppJi5g9E-BMAKPHtvtVVs4PoMqbK9avMipxqitJntoKV3n-d_UbJBLJOLrWKlgkegUrOR5u-qPBAIzfMF8sHiFvfSUUZ-BUjDptgBVxowA7Rb5gsqqRzoJGuOFYiqiHrpsZwu9OJspu2kY3TbnvwrorNIjwW-fM7do0ZEHfzjm5JfdNCguXncB5EBvfSWORFl9FcKft7n3U"/>
+</div>
+<h4 class="font-label-bold text-[18px]">Gimnasios y Fitness</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Accesorios de alta visibilidad para centros deportivos y eventos de atletismo.</p>
+</div>
+<div class="space-y-md">
+<div class="h-64 rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A beautiful outdoor lifestyle photograph of a person hiking in a scenic mountain area, holding a customized insulated bottle. The bottle's engraving is clearly visible, reflecting the adventurous spirit of the brand. The golden hour lighting creates a majestic and inspiring atmosphere, emphasizing the durability and reliability of the bottle in tough outdoor conditions." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnBvs782eBCggd2GM5UIwh9305e_A7c5te8wnNlez_pddEWyFIwzYHA_e2XiyYxUlAEKzclqg0VwreF_-L-VJfYqzh9D31CkIo4IqFMJEzSn8MFqSyTuY_EN_TCpbIl2tUjIxSB7pRCSqCEcZyWEsVXqQlk-bM2PpdBwGn36fHyeaoqgcenmDH5-SdSsm7cX6hr6yjQQRtMlLgg_6fTCgu3a6_-cPvTpHPIpobFiDslACcQCAre_Nm87Xk0SPIkNdemUOZRaj9DQw"/>
+</div>
+<h4 class="font-label-bold text-[18px]">Eventos y Outdoor</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">El compañero perfecto para expediciones y activaciones de marca al aire libre.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-xl px-gutter" id="quote">
+<div class="max-w-container-max mx-auto bg-inverse-surface text-inverse-on-surface rounded-[2rem] p-lg md:p-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+<div class="w-full h-full bg-gradient-to-l from-primary to-transparent"></div>
+</div>
+<div class="grid md:grid-cols-2 gap-xl items-center relative z-10">
+<div>
+<h2 class="font-display-xl-mobile md:font-display-xl text-display-xl-mobile md:text-display-xl mb-md">¿Listo para dar el siguiente paso?</h2>
+<p class="font-body-lg text-body-lg text-surface-variant mb-xl">Solicita una cotización personalizada para pedidos al por mayor o escríbenos directamente para asesoría técnica en diseño y materiales.</p>
+<div class="flex flex-col sm:flex-row gap-md">
+<button class="bg-primary-container text-on-primary-container px-xl py-lg rounded-xl font-label-bold text-center hover:scale-105 transition-transform flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">mail</span>
+                                Solicitar Cotización
+                            </button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-xl py-lg rounded-xl font-label-bold text-center hover:bg-white/20 transition-colors flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">rocket_launch</span>
+                                Hablar por WhatsApp
+                            </button>
+</div>
+</div>
+<div class="bg-surface rounded-2xl p-lg text-on-surface">
+<h4 class="font-headline-md text-headline-md mb-lg">Consulta Rápida</h4>
+<form class="space-y-md">
+<div class="grid grid-cols-2 gap-md">
+<div>
+<label class="font-label-bold text-[12px] uppercase block mb-xs">Nombre</label>
+<input class="w-full bg-surface-container border-outline-variant rounded-lg p-sm focus:border-primary focus:ring-0 transition-all" placeholder="Tu nombre" type="text"/>
+</div>
+<div>
+<label class="font-label-bold text-[12px] uppercase block mb-xs">Email</label>
+<input class="w-full bg-surface-container border-outline-variant rounded-lg p-sm focus:border-primary focus:ring-0 transition-all" placeholder="correo@ejemplo.com" type="email"/>
+</div>
+</div>
+<div>
+<label class="font-label-bold text-[12px] uppercase block mb-xs">Cantidad Estimada</label>
+<select class="w-full bg-surface-container border-outline-variant rounded-lg p-sm focus:border-primary focus:ring-0 transition-all">
+<option>12 - 50 unidades</option>
+<option>50 - 200 unidades</option>
+<option>200+ unidades</option>
+</select>
+</div>
+<div>
+<label class="font-label-bold text-[12px] uppercase block mb-xs">Mensaje</label>
+<textarea class="w-full bg-surface-container border-outline-variant rounded-lg p-sm focus:border-primary focus:ring-0 transition-all" placeholder="Cuéntanos sobre tu proyecto..." rows="3"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-md rounded-lg font-label-bold hover:bg-primary-container transition-colors" type="submit">Enviar Solicitud</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-xl bg-surface-container-low">
+<div class="flex flex-col md:flex-row justify-between items-center py-lg px-gutter max-w-container-max mx-auto gap-md border-t border-outline-variant/10">
+<div class="flex flex-col items-center md:items-start">
+<div class="font-headline-md text-headline-md font-bold text-on-surface mb-xs">Ink &amp; Heat Studio</div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Ink &amp; Heat Studio. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-lg">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Contact Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Shipping Info</a>
+</div>
+<div class="flex gap-md">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</button>
+</div>
+</div>
+</footer>
+<!-- Micro-interaction Script -->
+<script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>

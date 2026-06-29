@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Brenda Sublimados | Merchandising Personalizado Premium</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#fefcff",
+                        "primary-fixed": "#d8e2ff",
+                        "surface-tint": "#005bc0",
+                        "inverse-primary": "#adc7ff",
+                        "tertiary-fixed": "#ffdbcc",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "on-background": "#181c23",
+                        "outline": "#717786",
+                        "surface-container-high": "#e6e8f3",
+                        "surface": "#f9f9ff",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#adc7ff",
+                        "background": "#f9f9ff",
+                        "surface-container-highest": "#e0e2ed",
+                        "surface-bright": "#f9f9ff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#001a41",
+                        "primary": "#0059bb",
+                        "tertiary-container": "#c64f00",
+                        "surface-variant": "#e0e2ed",
+                        "inverse-surface": "#2d3039",
+                        "on-surface-variant": "#414754",
+                        "on-secondary-container": "#4b637e",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#0070ea",
+                        "secondary-container": "#c7dfff",
+                        "on-tertiary-fixed-variant": "#7c2e00",
+                        "on-tertiary-fixed": "#351000",
+                        "on-secondary-fixed": "#011d35",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#eef0fb",
+                        "error": "#ba1a1a",
+                        "tertiary": "#9e3d00",
+                        "surface-container-low": "#f1f3fe",
+                        "outline-variant": "#c1c6d7",
+                        "surface-container": "#ebedf9",
+                        "secondary-fixed-dim": "#b0c9e8",
+                        "on-tertiary-container": "#fffbff",
+                        "on-secondary-fixed-variant": "#314863",
+                        "secondary-fixed": "#d1e4ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#004493",
+                        "surface-dim": "#d7d9e5",
+                        "secondary": "#49607c",
+                        "on-surface": "#181c23",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "sm": "12px",
+                        "xl": "80px",
+                        "md": "24px",
+                        "lg": "48px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "display-xl-mobile": ["Plus Jakarta Sans"],
+                        "label-bold": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "display-xl": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "display-xl-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+                        "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "700"}],
+                        "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ink-shadow {
+            box-shadow: 0 10px 30px -5px rgba(16, 42, 67, 0.06);
+        }
+        .ink-shadow-hover:hover {
+            box-shadow: 0 20px 40px -10px rgba(16, 42, 67, 0.12);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md min-h-screen flex flex-col">
+    <!-- TopNavBar -->
+    <header class="w-full top-0 sticky z-50 shadow-sm bg-surface">
+        <nav class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+            <a href="index.html" class="font-headline-md text-headline-md font-bold text-primary flex items-center gap-xs">
+                Brenda Sublimados
+            </a>
+            <!-- Desktop Nav Links -->
+            <div class="hidden md:flex items-center space-x-lg">
+                <a class="text-primary border-b-2 border-primary pb-1 font-bold font-body-md text-body-md" href="index.html">Home</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="../ink_heat_studio_tazas/index.html">Mugs</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="../ink_heat_studio_polos/index.html">Polos</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="../ink_heat_studio_bidones/index.html">Bottles</a>
+            </div>
+            <!-- Desktop Button -->
+            <div class="hidden md:block">
+                <a href="#quote" class="bg-primary text-on-primary px-lg py-sm rounded-lg font-label-bold text-label-bold transition-all duration-200 ease-in-out active:scale-95 hover:bg-primary-container inline-block">
+                    Get Quote
+                </a>
+            </div>
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-primary p-2 focus:outline-none" aria-label="Toggle Menu">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </nav>
+        <!-- Mobile Dropdown Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-surface border-t border-outline-variant/30 px-gutter py-md space-y-sm shadow-md transition-all">
+            <a class="block text-primary font-bold font-body-md text-body-md py-2" href="index.html">Home</a>
+            <a class="block text-on-surface-variant hover:text-primary font-body-md text-body-md py-2" href="../ink_heat_studio_tazas/index.html">Mugs</a>
+            <a class="block text-on-surface-variant hover:text-primary font-body-md text-body-md py-2" href="../ink_heat_studio_polos/index.html">Polos</a>
+            <a class="block text-on-surface-variant hover:text-primary font-body-md text-body-md py-2" href="../ink_heat_studio_bidones/index.html">Bottles</a>
+            <a href="#quote" class="block bg-primary text-on-primary text-center px-lg py-sm rounded-lg font-label-bold text-label-bold">Get Quote</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden pt-lg pb-xl px-gutter max-w-container-max mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-lg items-center">
+                <!-- Hero Content -->
+                <div class="space-y-md z-10 order-2 lg:order-1">
+                    <span class="inline-block px-sm py-xs bg-secondary-container text-on-secondary-container rounded-full font-label-bold text-[12px] uppercase mb-xs tracking-wider">
+                        Personalización Premium
+                    </span>
+                    <h1 class="font-display-xl text-display-xl-mobile md:text-display-xl text-on-background leading-tight">
+                        Merchandising que tus clientes <span class="text-primary">realmente querrán usar</span>
+                    </h1>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Personalización premium para empresas y regalos únicos con impresión HD que no se borra. Calidad que perdura en cada detalle.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-base pt-md">
+                        <a href="#quote" class="bg-primary text-on-primary px-lg py-md rounded-xl font-label-bold text-center transition-all hover:shadow-lg active:scale-95 hover:bg-primary-container">
+                            Cotizar para Empresa
+                        </a>
+                        <a href="https://wa.me/51932738456" target="_blank" class="border-2 border-primary text-primary px-lg py-md rounded-xl font-label-bold text-center transition-all hover:bg-primary/5 active:scale-95">
+                            Personalizar un Regalo
+                        </a>
+                    </div>
+                </div>
+                <!-- Hero Image Mockup -->
+                <div class="relative order-1 lg:order-2 flex justify-center">
+                    <div class="rounded-[2rem] overflow-hidden ink-shadow aspect-[4/3] w-full max-w-xl group relative">
+                        <div class="absolute -inset-1 bg-gradient-to-tr from-primary/10 to-transparent rounded-[2rem] -z-10 group-hover:scale-105 transition-transform duration-500"></div>
+                        <img alt="Colección de merchandising personalizado premium" class="w-full h-full object-cover rounded-[2rem] shadow-md transition-transform duration-700 group-hover:scale-102" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuZLcorZptl1uAljiYFCMErtEn--hVPiAvi-KQVXevaQl-e3go8iLv6fp2qHtr0i0ILKNz9BHoM_KCeeSxO-LtHZ9tndwAe8pG6jgLaxGB7yKC0QH7bOV3HxfkoUiClw5pDOpHD0wg7yC6M0a8Ffnx-LUW_Jop7UqYmeWQPtOREtSj2B4CaimT3mahMh5mRNYQApo8trFp3-OWJavX7UxWh4VA3szJx6WZWQhvI8XMY4DVrNbGt3f22le4Tz8K3O2pbq8WQEc7FSc"/>
+                    </div>
+                    <!-- Decorative blur element -->
+                    <div class="absolute -z-10 -bottom-8 -right-8 w-64 h-64 bg-primary-fixed rounded-full blur-3xl opacity-20"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="bg-surface-container-low py-lg px-gutter border-t border-b border-outline-variant/10">
+            <div class="max-w-container-max mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-md md:gap-lg py-base text-center">
+                    <!-- Feature 1 -->
+                    <div class="flex flex-col items-center p-base space-y-xs">
+                        <div class="w-12 h-12 bg-primary-container/20 text-primary rounded-full flex items-center justify-center mb-base">
+                            <span class="material-symbols-outlined text-3xl">print</span>
+                        </div>
+                        <h3 class="font-label-bold text-[16px] uppercase tracking-wider text-on-background">Impresión HD</h3>
+                        <p class="font-body-md text-on-surface-variant text-sm max-w-xs">Detalles nítidos y colores vivos permanentes.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="flex flex-col items-center p-base space-y-xs">
+                        <div class="w-12 h-12 bg-primary-container/20 text-primary rounded-full flex items-center justify-center mb-base">
+                            <span class="material-symbols-outlined text-3xl">local_shipping</span>
+                        </div>
+                        <h3 class="font-label-bold text-[16px] uppercase tracking-wider text-on-background">Envíos Rápidos</h3>
+                        <p class="font-body-md text-on-surface-variant text-sm max-w-xs">Logística eficiente para tus plazos corporativos.</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="flex flex-col items-center p-base space-y-xs">
+                        <div class="w-12 h-12 bg-primary-container/20 text-primary rounded-full flex items-center justify-center mb-base">
+                            <span class="material-symbols-outlined text-3xl">inventory_2</span>
+                        </div>
+                        <h3 class="font-label-bold text-[16px] uppercase tracking-wider text-on-background">Sin Pedido Mínimo</h3>
+                        <p class="font-body-md text-on-surface-variant text-sm max-w-xs">Desde una sola unidad para regalos personalizados.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="py-xl px-gutter max-w-container-max mx-auto">
+            <div class="text-center mb-lg space-y-xs">
+                <h2 class="font-headline-lg text-headline-lg text-on-background">Explora nuestras categorías</h2>
+                <div class="w-16 h-1 bg-primary mx-auto rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+                <!-- Tazas Card -->
+                <a href="../ink_heat_studio_tazas/index.html" class="group bg-surface rounded-2xl p-md border border-outline-variant/30 ink-shadow ink-shadow-hover transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="overflow-hidden rounded-xl mb-base bg-surface-container aspect-[4/3]">
+                            <img alt="Tazas personalizadas premium" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsQWSPiPrZko8BzykIc4mFyTY0NWyii_UlOMAK_3Ku2xGeDXPCXKp5xIx7Mb90SQk946_ej_dcbLUMObXcXNL42ApYfoawmpOVGZpKspLUS90e_BVAXtbVnak-nghorKTvr9Z9xVLwbZd-82i2bG6pjMavrNJ7pLQmfphi0L0OqOrOzwBIRfRcv3pnbhJXZURr8Pbku89wsbgJ7FYvDq4pLCLere0tRNcT0lFEfIbKtkMru9eZYbY6B7uCDlcGHRLKlxg3uGA9s3U"/>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-xs">Tazas Personalizadas</h3>
+                        <p class="font-body-md text-on-surface-variant text-sm mb-md">
+                            Tazas mágicas, color interno y cerámica clásica de alta resistencia.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-xs pt-base border-t border-outline-variant/20">
+                        <span class="bg-secondary-container/30 text-on-secondary-container px-xs py-1 rounded-full text-[11px] font-label-bold">MÁGICAS</span>
+                        <span class="bg-secondary-container/30 text-on-secondary-container px-xs py-1 rounded-full text-[11px] font-label-bold">CERÁMICA</span>
+                        <span class="bg-secondary-container/30 text-on-secondary-container px-xs py-1 rounded-full text-[11px] font-label-bold">REGALO</span>
+                    </div>
+                </a>
+
+                <!-- Polos Card -->
+                <a href="../ink_heat_studio_polos/index.html" class="group bg-surface rounded-2xl p-md border border-outline-variant/30 ink-shadow ink-shadow-hover transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="overflow-hidden rounded-xl mb-base bg-surface-container aspect-[4/3]">
+                            <img alt="Polos sublimados de alta calidad" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsuYOlgQM1Kxah_x59UaIKMI6N2EjmivNdcTyYh4uomNbjvgj_bKVx2iD6ZI3DvUVxKHd8UAP0cUxBWISCD5v14lVuCztE1YuVi5Kaqb22-CJLDrWpMm4qG1VNqHQ_64f1pkK9YaJwO2QyRLpDMtP-QUGHT02o1VDfiu_ad2Lt3lZm6L5l8oKzkCs0NNb7JcmAQUYzI7am4bSWrRLLmjX796aA7Cmt2HkgXB8gpzlzZp0KZDUa7wu7ttI-rH8yrBUm7ai7TMGi9Qk"/>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-xs">Polos Sublimados</h3>
+                        <p class="font-body-md text-on-surface-variant text-sm mb-md">
+                            Prendas corporativas, deportivas y casuales con tacto algodón y full color.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-xs pt-base border-t border-outline-variant/20">
+                        <span class="bg-secondary-container/30 text-on-secondary-container px-xs py-1 rounded-full text-[11px] font-label-bold">CORPORATIVO</span>
+                        <span class="bg-secondary-container/30 text-on-secondary-container px-xs py-1 rounded-full text-[11px] font-label-bold">DRY-FIT</span>
+                    </div>
+                </a>
+
+                <!-- Bidones Card -->
+                <a href="../ink_heat_studio_bidones/index.html" class="group bg-surface rounded-2xl p-md border border-outline-variant/30 ink-shadow ink-shadow-hover transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="overflow-hidden rounded-xl mb-base bg-surface-container aspect-[4/3]">
+                            <img alt="Tomatodos y bidones premium" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtfTV273jyDyKPakZtrJmM_JJDEIFxo-lmzCxXAeRRZyJx_M7bl7PhzxSW3GAGkewVVeprkQR7ylc9oN_yAc-bmG_8fxBN-V9dxXbVUUpNep7NWuMpW2snwj9P8rg8ZPfAhxzSHfzvM6SyAk_i1drCpUNR4273_ExvnFuQ6_Aj1TdF3tdVDk1G5ojHlzQEhj_V7Ge6dKYs_UYbKvo3xTlvHptP3LzdQKWr7aAdcnZkFNeQemJz8RIG9YI0fjcAai5O1iyRaNqd1b4"/>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-xs">Bidones y Tomatodos</h3>
+                        <p class="font-body-md text-on-surface-variant text-sm mb-md">
+                            Opciones en aluminio, acero inoxidable y materiales eco-amigables.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-xs pt-base border-t border-outline-variant/20">
+                        <span class="bg-secondary-container/30 text-on-secondary-container px-xs py-1 rounded-full text-[11px] font-label-bold">ALUMINIO</span>
+                        <span class="bg-secondary-container/30 text-on-secondary-container px-xs py-1 rounded-full text-[11px] font-label-bold">ECO-FRIENDLY</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- CTA Split Section -->
+        <section class="py-xl px-gutter bg-surface-container-low border-t border-b border-outline-variant/10">
+            <div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-lg">
+                <!-- Regalo Unico CTA Card -->
+                <div class="bg-surface rounded-3xl p-lg md:p-xl border border-outline-variant/30 ink-shadow flex flex-col justify-between items-center text-center space-y-md">
+                    <div class="w-16 h-16 bg-primary-container/20 text-primary rounded-full flex items-center justify-center">
+                        <span class="material-symbols-outlined text-4xl">redeem</span>
+                    </div>
+                    <div class="space-y-base">
+                        <h3 class="font-headline-lg text-headline-lg text-on-background">¿Buscas un regalo único?</h3>
+                        <p class="font-body-md text-on-surface-variant max-w-sm">
+                            Crea detalles inolvidables para cumpleaños, aniversarios o eventos especiales sin mínimos de compra.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/51932738456" target="_blank" class="w-full sm:w-auto bg-[#25d366] text-white px-lg py-md rounded-xl font-label-bold flex items-center justify-center gap-base transition-all hover:bg-[#20ba5a] active:scale-95 shadow-md">
+                        <span class="material-symbols-outlined">chat</span>
+                        WhatsApp Directo
+                    </a>
+                </div>
+
+                <!-- Pedido Corporativo Form Card -->
+                <div id="quote" class="bg-inverse-surface text-inverse-on-surface rounded-3xl p-lg md:p-xl shadow-lg border border-outline-variant/10 space-y-md">
+                    <div class="space-y-xs">
+                        <h3 class="font-headline-lg text-headline-lg text-white">¿Pedido corporativo?</h3>
+                        <p class="font-body-md text-surface-variant text-sm">
+                            Optimiza la imagen de tu empresa con merchandising de alta fidelidad.
+                        </p>
+                    </div>
+                    <form class="space-y-md text-on-surface">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+                            <div>
+                                <label class="font-label-bold text-[12px] uppercase block mb-xs text-white">Nombre</label>
+                                <input class="w-full bg-surface-container border-outline-variant rounded-lg p-sm focus:border-primary focus:ring-0 transition-all font-body-md text-sm" placeholder="Tu nombre" type="text" required/>
+                            </div>
+                            <div>
+                                <label class="font-label-bold text-[12px] uppercase block mb-xs text-white">WhatsApp</label>
+                                <input class="w-full bg-surface-container border-outline-variant rounded-lg p-sm focus:border-primary focus:ring-0 transition-all font-body-md text-sm" placeholder="+51..." type="tel"/>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+                            <div>
+                                <label class="font-label-bold text-[12px] uppercase block mb-xs text-white">Producto</label>
+                                <select class="w-full bg-surface-container border-outline-variant rounded-lg p-sm focus:border-primary focus:ring-0 transition-all font-body-md text-sm">
+                                    <option>Tazas</option>
+                                    <option>Polos</option>
+                                    <option>Bidones</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="font-label-bold text-[12px] uppercase block mb-xs text-white">Cantidad</label>
+                                <input class="w-full bg-surface-container border-outline-variant rounded-lg p-sm focus:border-primary focus:ring-0 transition-all font-body-md text-sm" placeholder="Ej. 50" type="number" min="1"/>
+                            </div>
+                        </div>
+                        <button class="w-full bg-primary text-on-primary py-md rounded-xl font-label-bold hover:bg-primary-container transition-colors shadow-md active:scale-[0.98]" type="submit">
+                            Solicitar Cotización
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nuestro Trabajo (Portfolio) Section -->
+        <section class="py-xl px-gutter max-w-container-max mx-auto">
+            <div class="text-center mb-xl space-y-xs">
+                <h2 class="font-headline-lg text-headline-lg text-on-background">Nuestro Trabajo</h2>
+                <p class="font-body-md text-on-surface-variant">Calidad real entregada a clientes satisfechos</p>
+                <div class="w-16 h-1 bg-primary mx-auto rounded-full mt-xs"></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-md max-w-4xl mx-auto">
+                <!-- Portfolio item 1 -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-sm border border-outline-variant/20 aspect-square">
+                    <img alt="Muestra de taza personalizada con arte fractal" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUE-Z-rwlEnxM246_-yR2obon5jqSk5glHwuEAJzc9vYZFk4ADis6uyUXebnFrsz-qz0Pup8vqwSDHuYgqq-khayo9_Is224_GeHDT2k-No7rQNXhRXDvMkZb7JgoxC1SQTE0kb-phYOKYOfJTX90jg1ezoREQjaCYVddkUqea_SOXIBB6HjGdb5CJY7UGw-yTUeH975SN8eJ2_6WLmVFi9L0zjVyHyVwZqp8J6IrAwkFyEEbOpWnVtJ3Xx851EkzP0SiW-7Aa73s"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-md">
+                        <div class="text-white">
+                            <h4 class="font-label-bold text-sm">Cerámica Especial</h4>
+                            <p class="text-xs text-white/80">Sublimación de alta fidelidad con arte personalizado</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portfolio item 2 -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-sm border border-outline-variant/20 aspect-square">
+                    <img alt="Muestra de kit de oficina corporativo" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKPqi71STQpZeFr-hiEAq94x_IF8GXxJ3-LUiT7nzGC4sl-IPrT_bmn6Q_blSrt7Ua3txuwa6rDML7z7ODI7nd-FSVyv3YotnbMNAH1Ik4p4ZqVbWZ-Yn2BTSddYK0wZ6xDgAPZUkVbfTn1Hvdcu_T8Q4AQf3HD9zctY9I417_KhP6EhUI5qDkhVLOlY6Cb65blMmkQPQpAKshY825jK0DwTG25sVVJpedzBYEyJzWLw0B6u34FcnL-Jc4xMWhwmxUrO8iwtqLcEk"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-md">
+                        <div class="text-white">
+                            <h4 class="font-label-bold text-sm">Kit Corporativo Navy</h4>
+                            <p class="text-xs text-white/80">Bidón de acero y libreta para identidad de marca</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portfolio item 3 -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-sm border border-outline-variant/20 aspect-square">
+                    <img alt="Muestra de polos deportivos verdes" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALv7l2bv3mJyNYUe8q6t-heeCMhYSz4MfNxbBxmbrwfCebzGvpdAjlt7d5ZtFKK_DlV5sxqt-z1xS_j41myygazeGPIoN89i9Jv2Nne4QXeeyp0LJM-IJ8xXI_M2UJUXWQr-uo6XAImg9U4MQj8gozY0XCi62FLhIlNNIfc77Jqnb7ziXRQOTmXlp2y-ablCfbYW1TFlmyD9g3Dij4PnCVHAqqasa0a4B1XDB7KyZ1JIVlBwG16dhLiMuJoYTvTomEeiIUsaAtMk8"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-md">
+                        <div class="text-white">
+                            <h4 class="font-label-bold text-sm">Uniformes Deportivos</h4>
+                            <p class="text-xs text-white/80">Estampado Dry-Fit de alta visibilidad para eventos</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portfolio item 4 -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-sm border border-outline-variant/20 aspect-square">
+                    <img alt="Muestra de polo corporativo blanco" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsuYOlgQM1Kxah_x59UaIKMI6N2EjmivNdcTyYh4uomNbjvgj_bKVx2iD6ZI3DvUVxKHd8UAP0cUxBWISCD5v14lVuCztE1YuVi5Kaqb22-CJLDrWpMm4qG1VNqHQ_64f1pkK9YaJwO2QyRLpDMtP-QUGHT02o1VDfiu_ad2Lt3lZm6L5l8oKzkCs0NNb7JcmAQUYzI7am4bSWrRLLmjX796aA7Cmt2HkgXB8gpzlzZp0KZDUa7wu7ttI-rH8yrBUm7ai7TMGi9Qk"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-md">
+                        <div class="text-white">
+                            <h4 class="font-label-bold text-sm">Polos Premium con Detalle</h4>
+                            <p class="text-xs text-white/80">Elegante acabado en manga y cuello con branding bordado</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Preguntas Frecuentes (FAQ) Section -->
+        <section class="py-xl px-gutter bg-surface-container-low border-t border-outline-variant/10">
+            <div class="max-w-2xl mx-auto space-y-lg">
+                <div class="text-center space-y-xs">
+                    <h2 class="font-headline-lg text-headline-lg text-on-background">Preguntas Frecuentes</h2>
+                    <div class="w-16 h-1 bg-primary mx-auto rounded-full mt-xs"></div>
+                </div>
+                <div class="space-y-base">
+                    <!-- FAQ 1 -->
+                    <div class="border border-outline-variant/30 rounded-xl bg-surface overflow-hidden">
+                        <button class="faq-btn w-full flex justify-between items-center p-md font-label-bold text-on-background text-left hover:bg-surface-container transition-colors">
+                            <span>¿La impresión se borra con las lavadas?</span>
+                            <span class="material-symbols-outlined text-primary transition-transform duration-300">expand_more</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <p class="p-md pt-0 text-sm text-on-surface-variant font-body-md border-t border-outline-variant/10">
+                                Nuestras impresiones utilizan tecnología de sublimación de alta temperatura, lo que significa que la tinta se funde químicamente con las fibras del polo o el recubrimiento cerámico de la taza. No se agrieta, no se borra y es apta para lavavajillas y microondas.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- FAQ 2 -->
+                    <div class="border border-outline-variant/30 rounded-xl bg-surface overflow-hidden">
+                        <button class="faq-btn w-full flex justify-between items-center p-md font-label-bold text-on-background text-left hover:bg-surface-container transition-colors">
+                            <span>¿Ofrecen ayuda con el diseño corporativo?</span>
+                            <span class="material-symbols-outlined text-primary transition-transform duration-300">expand_more</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <p class="p-md pt-0 text-sm text-on-surface-variant font-body-md border-t border-outline-variant/10">
+                                Sí, contamos con un equipo de diseño que puede ayudarte a adaptar tu logotipo y colores de marca a nuestras plantillas de tazas, polos y bidones para asegurar que el resultado final sea impecable antes de la producción.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- FAQ 3 -->
+                    <div class="border border-outline-variant/30 rounded-xl bg-surface overflow-hidden">
+                        <button class="faq-btn w-full flex justify-between items-center p-md font-label-bold text-on-background text-left hover:bg-surface-container transition-colors">
+                            <span>¿Cuál es el tiempo de entrega promedio?</span>
+                            <span class="material-symbols-outlined text-primary transition-transform duration-300">expand_more</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <p class="p-md pt-0 text-sm text-on-surface-variant font-body-md border-t border-outline-variant/10">
+                                Para pedidos individuales o regalos, procesamos y despachamos en 24-48 horas. Para pedidos corporativos de gran volumen, el tiempo promedio es de 5 a 7 días hábiles, dependiendo de la cantidad y complejidad.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full bg-inverse-surface text-inverse-on-surface border-t border-outline-variant/10">
+        <div class="max-w-container-max mx-auto py-xl px-gutter grid grid-cols-1 md:grid-cols-3 gap-lg border-b border-outline-variant/10">
+            <!-- Left Info -->
+            <div class="space-y-sm">
+                <div class="font-headline-md text-headline-md font-bold text-white">Brenda Sublimados</div>
+                <p class="text-surface-variant text-sm font-body-md max-w-xs leading-relaxed">
+                    Líderes en sublimación de alta gama. Transformamos artículos cotidianos en herramientas de marketing poderosas y regalos con significado.
+                </p>
+                <div class="flex gap-base pt-xs">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-all text-white" aria-label="Share">
+                        <span class="material-symbols-outlined text-[20px]">share</span>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-all text-white" aria-label="Instagram">
+                        <span class="material-symbols-outlined text-[20px]">camera</span>
+                    </a>
+                </div>
+            </div>
+            <!-- Middle Links (Products) -->
+            <div class="space-y-sm">
+                <h4 class="font-label-bold text-white uppercase text-xs tracking-wider">Productos</h4>
+                <ul class="space-y-xs font-body-md text-sm text-surface-variant">
+                    <li><a class="hover:text-white transition-colors" href="../ink_heat_studio_tazas/index.html">Mugs</a></li>
+                    <li><a class="hover:text-white transition-colors" href="../ink_heat_studio_polos/index.html">Polos</a></li>
+                    <li><a class="hover:text-white transition-colors" href="../ink_heat_studio_bidones/index.html">Bottles</a></li>
+                    <li><a class="hover:text-white transition-colors" href="#quote">Bulk Orders</a></li>
+                </ul>
+            </div>
+            <!-- Right Links (Contact) -->
+            <div class="space-y-sm">
+                <h4 class="font-label-bold text-white uppercase text-xs tracking-wider">Contacto</h4>
+                <ul class="space-y-xs font-body-md text-sm text-surface-variant">
+                    <li><a class="hover:text-white transition-colors" href="#">Contact Us</a></li>
+                    <li><a class="hover:text-white transition-colors" href="#">Privacy Policy</a></li>
+                    <li class="flex items-center gap-xs"><span class="material-symbols-outlined text-[16px]">location_on</span> Lima, Perú</li>
+                </ul>
+            </div>
+        </div>
+        <!-- Bottom Bar -->
+        <div class="max-w-container-max mx-auto py-md px-gutter flex flex-col sm:flex-row justify-between items-center text-xs text-surface-variant gap-xs">
+            <p>© 2024 Ink &amp; Heat Sublimation Studio. All rights reserved.</p>
+            <div class="flex items-center gap-xs font-label-bold text-[10px] uppercase tracking-wider text-white">
+                <span class="material-symbols-outlined text-[14px]">verified</span>
+                Premium Quality Certified
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // FAQ Toggle
+        document.querySelectorAll('.faq-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector('.material-symbols-outlined');
+                
+                // Toggle open/closed state
+                if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+                    content.style.maxHeight = '0px';
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    // Close others
+                    document.querySelectorAll('.faq-content').forEach(c => c.style.maxHeight = '0px');
+                    document.querySelectorAll('.faq-btn .material-symbols-outlined').forEach(i => i.style.transform = 'rotate(0deg)');
+                    
+                    // Open this
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+
+        // Smooth scroll for anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
